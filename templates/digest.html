@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+
+  <h1 style="color: #333;">Your Morning Digest</h1>
+
+  <h2 style="color: #555;">Weather in {{ weather.city }}</h2>
+  <p>
+    {{ weather.description | capitalize }} — 
+    {{ weather.temp }}°C, feels like {{ weather.feels_like }}°C. 
+    Humidity: {{ weather.humidity }}%
+  </p>
+
+  <hr>
+
+  <h2 style="color: #555;">Top Stories: {{ topic }}</h2>
+  {% for article in news %}
+  <div style="margin-bottom: 16px;">
+    <a href="{{ article.url }}" style="font-weight: bold; color: #1a0dab;">
+      {{ article.title }}
+    </a>
+    <p style="color: #666; margin: 4px 0;">{{ article.source }}</p>
+    <p style="margin: 4px 0;">{{ article.description }}</p>
+  </div>
+  {% endfor %}
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+2026-06-11 16:10:12,910 [INFO] Starting digest...
+2026-06-11 16:10:13,078 [INFO] Weather fetched for London
+2026-06-11 16:10:13,422 [INFO] Fetched 1 articles
+2026-06-11 16:10:13,430 [INFO] Template rendered
+2026-06-11 16:10:14,496 [INFO] Digest sent successfully
